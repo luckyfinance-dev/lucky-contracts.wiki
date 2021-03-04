@@ -1,6 +1,12 @@
 FARMING AND STAKING POOLS
 
-| PID	| Name	| TokenOnly	| Address	| Allocation | BP	| FeeBP |
+## Token and LP List
+| PID | Name | TokenOnly | Address | Allocation | BP | FeeBP |
+| PID | Name | TokenOnly | Address | Allocation | BP | FeeBP |
+| PID | Name | TokenOnly | Address | Allocation | BP | FeeBP |
+| PID | Name | TokenOnly | Address | Allocation | BP | FeeBP |
+| PID | Name | TokenOnly | Address | Allocation | BP | FeeBP |
+| PID | Name | TokenOnly | Address | Allocation | BP | FeeBP |
 
 BP = Basis Points
 
